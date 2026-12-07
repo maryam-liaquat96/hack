@@ -1,249 +1,224 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
- <!DOCTYPE html>
-<html lang="en">
-<head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sahulat - Home Services</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sahulat – Home Services</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<header class="header">
-  <div class="container navbar">
-    <a href="#home" class="logo"><span>S</span> Sahulat</a>
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#services">Services</a>
+<!-- ========== HEADER ========== -->
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="#home">Sahul<span>at</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#categories">Services</a>
       <a href="#providers">Providers</a>
-      <a href="#bookings">My Bookings</a>
+      <a href="#book">Book</a>
+      <a href="#my-bookings">My Bookings</a>
     </nav>
-    <div class="nav-buttons">
-      <button id="languageBtn">اردو</button>
-      <button id="themeBtn">🌙</button>
-      <a href="#booking" class="nav-book">Book Now</a>
-    </div>
   </div>
 </header>
 
-<section class="hero" id="home">
-  <div class="container hero-content">
-    <div class="hero-text">
-      <span class="tag">WELCOME TO SAHULAT</span>
-      <h1>Find Trusted Home Services Near You</h1>
-      <p>Book trusted professionals for your everyday needs. Easy, reliable and affordable services in one place.</p>
-      <div class="search-box">
-        <input type="text" id="searchInput" placeholder="Search electrician, plumber, cleaning...">
-        <button id="searchBtn">Search</button>
-      </div>
-      <div class="hero-points">
-        <span>✓ Verified Providers</span>
-        <span>✓ Easy Booking</span>
-        <span>✓ Affordable Prices</span>
-      </div>
-    </div>
-    <div class="hero-image">
-      <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=900" alt="Home service professional">
+<main id="home">
+
+<!-- ========== LANDING: HERO ========== -->
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Everyday services, one app</p>
+    <h1>Trusted help for your home, health, bills and learning.</h1>
+    <p class="lead">Find verified electricians, plumbers, cleaners and more in your area, and book in minutes.</p>
+    <div class="search" role="search">
+      <label for="q" class="sr" style="position:absolute;left:-9999px">Search services</label>
+      <input id="q" type="search" placeholder="Try “AC repair in DHA, Karachi”">
+      <a class="btn" href="#providers">Search</a>
     </div>
   </div>
 </section>
 
-<section class="section" id="services">
-  <div class="container">
-    <div class="heading">
-      <span class="tag">OUR SERVICES</span>
-      <h2>Explore Our Services</h2>
-      <p>Choose a service according to your needs.</p>
-    </div>
-
-    <div class="service-grid">
-      <button class="service-card" data-category="Home Services">
-        <span>🏠</span>
-        <h3>Home Services</h3>
-        <p>Cleaning, plumbing and electrical work.</p>
-      </button>
-      <button class="service-card" data-category="Health">
-        <span>❤️</span>
-        <h3>Health</h3>
-        <p>Home health and care services.</p>
-      </button>
-      <button class="service-card" data-category="Bills & Top-ups">
-        <span>💳</span>
-        <h3>Bills & Top-ups</h3>
-        <p>Everyday bill and top-up assistance.</p>
-      </button>
-      <button class="service-card" data-category="Education">
-        <span>📚</span>
-        <h3>Education</h3>
-        <p>Learning and home tutoring services.</p>
-      </button>
+<!-- ========== LANDING: CATEGORIES ========== -->
+<section class="section" id="categories">
+  <div class="wrap">
+    <div class="section-head"><h2>What do you need today?</h2></div>
+    <div class="grid-4">
+      <a class="card cat active" href="#providers"><div class="icon">🛠️</div><h3>Home Services</h3><p>Repairs, cleaning, painting</p></a>
+      <a class="card cat" href="#categories"><div class="icon">🩺</div><h3>Health</h3><p>Doctors, labs, pharmacy</p></a>
+      <a class="card cat" href="#categories"><div class="icon">💡</div><h3>Bills &amp; Top-ups</h3><p>Utilities, mobile, internet</p></a>
+      <a class="card cat" href="#categories"><div class="icon">🎓</div><h3>Education</h3><p>Tutors and courses</p></a>
     </div>
   </div>
 </section>
 
-<section class="section providers-section" id="providers">
-  <div class="container">
-    <div class="heading">
-      <span class="tag">OUR PROFESSIONALS</span>
-      <h2>Popular Service Providers</h2>
-      <p>Find experienced and verified professionals.</p>
+<!-- ========== PROVIDER LISTING ========== -->
+<section class="section alt" id="providers">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Home Services providers</h2>
+      <p>Showing 6 providers near Karachi</p>
     </div>
 
+    <!-- Filter controls (layout only) -->
     <div class="filters">
-      <input type="search" id="providerSearch" placeholder="Search provider or service...">
-      <select id="categoryFilter">
-        <option value="">All Categories</option>
-        <option>Home Services</option>
-        <option>Health</option>
-        <option>Bills & Top-ups</option>
-        <option>Education</option>
-      </select>
-      <select id="areaFilter">
-        <option value="">All Areas</option>
-        <option>Garden East</option>
-        <option>Gulshan</option>
-        <option>Clifton</option>
-        <option>DHA</option>
-        <option>Korangi</option>
-      </select>
+      <div><label for="f-service">Service</label>
+        <select id="f-service"><option>All services</option><option>Electrician</option><option>Plumber</option><option>AC Technician</option><option>Home Cleaning</option></select></div>
+      <div><label for="f-area">Area</label>
+        <select id="f-area"><option>All areas</option><option>DHA</option><option>Gulshan-e-Iqbal</option><option>North Nazimabad</option><option>Clifton</option></select></div>
+      <div><label for="f-rating">Minimum rating</label>
+        <select id="f-rating"><option>Any rating</option><option>4.0+</option><option>4.5+</option></select></div>
+      <label class="check"><input type="checkbox" checked> Verified only</label>
     </div>
 
-    <div class="provider-grid" id="providerGrid"></div>
-    <p id="noResults" hidden>No providers found.</p>
+    <div class="grid-3">
+      <article class="card provider">
+        <div class="p-top"><div class="avatar">AK</div><div><h3>Ali Khan</h3><p>Electrician</p></div></div>
+        <div class="p-meta"><span class="rating"><span class="star">★</span> 4.8 (126 reviews)</span><span>DHA, Clifton</span><span><span class="badge">✓ Verified</span></span></div>
+        <div class="btn-row"><a class="btn btn-outline" href="#profile-ali">View profile</a><a class="btn" href="#book">Book Now</a></div>
+      </article>
+      <article class="card provider">
+        <div class="p-top"><div class="avatar">BH</div><div><h3>Bilal Hussain</h3><p>Plumber</p></div></div>
+        <div class="p-meta"><span class="rating"><span class="star">★</span> 4.6 (89 reviews)</span><span>Gulshan-e-Iqbal, Gulistan-e-Jauhar</span><span><span class="badge">✓ Verified</span></span></div>
+        <div class="btn-row"><a class="btn btn-outline" href="#profile-ali">View profile</a><a class="btn" href="#book">Book Now</a></div>
+      </article>
+      <article class="card provider">
+        <div class="p-top"><div class="avatar">SF</div><div><h3>Sana Fatima</h3><p>Home Cleaning</p></div></div>
+        <div class="p-meta"><span class="rating"><span class="star">★</span> 4.9 (203 reviews)</span><span>Clifton, DHA</span><span><span class="badge">✓ Verified</span></span></div>
+        <div class="btn-row"><a class="btn btn-outline" href="#profile-ali">View profile</a><a class="btn" href="#book">Book Now</a></div>
+      </article>
+      <article class="card provider">
+        <div class="p-top"><div class="avatar">UR</div><div><h3>Usman Raza</h3><p>AC Technician</p></div></div>
+        <div class="p-meta"><span class="rating"><span class="star">★</span> 4.4 (57 reviews)</span><span>North Nazimabad, Nazimabad</span><span><span class="badge">✓ Verified</span></span></div>
+        <div class="btn-row"><a class="btn btn-outline" href="#profile-ali">View profile</a><a class="btn" href="#book">Book Now</a></div>
+      </article>
+      <article class="card provider">
+        <div class="p-top"><div class="avatar">IA</div><div><h3>Imran Ahmed</h3><p>Painter</p></div></div>
+        <div class="p-meta"><span class="rating"><span class="star">★</span> 4.5 (41 reviews)</span><span>Gulshan-e-Iqbal, PECHS</span><span><span class="badge">✓ Verified</span></span></div>
+        <div class="btn-row"><a class="btn btn-outline" href="#profile-ali">View profile</a><a class="btn" href="#book">Book Now</a></div>
+      </article>
+      <article class="card provider">
+        <div class="p-top"><div class="avatar">NM</div><div><h3>Nadia Malik</h3><p>Pest Control</p></div></div>
+        <div class="p-meta"><span class="rating"><span class="star">★</span> 4.7 (72 reviews)</span><span>DHA, Clifton, Saddar</span><span><span class="badge">✓ Verified</span></span></div>
+        <div class="btn-row"><a class="btn btn-outline" href="#profile-ali">View profile</a><a class="btn" href="#book">Book Now</a></div>
+      </article>
+    </div>
   </div>
 </section>
 
-<section class="section booking-section" id="booking">
-  <div class="container">
-    <div class="heading">
-      <span class="tag">BOOK A SERVICE</span>
-      <h2>Book Your Appointment</h2>
-      <p>Fill in your details to book a service.</p>
+<!-- ========== BOOKING FORM ========== -->
+<section class="section" id="book">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Book Ali Khan</h2>
+      <p>Electrician · PKR 1,500 – 4,000 per visit</p>
     </div>
+    <div class="form-card">
 
-    <form id="bookingForm" class="booking-form">
+      <!-- Example status banners (swap/show as needed) -->
+      <div class="alert fail" role="alert">Please fix the highlighted field before submitting.</div>
+      <div class="alert success" role="status">Booking request sent! Ali Khan will confirm shortly.</div>
+
       <div class="form-grid">
-        <div>
-          <label for="customerName">Full Name *</label>
-          <input type="text" id="customerName" placeholder="Enter your name" required>
+        <div class="field ok">
+          <label for="name">Full name</label>
+          <input id="name" type="text" value="Ayesha Siddiqui" autocomplete="name">
+          <p class="msg">Looks good</p>
         </div>
-        <div>
-          <label for="phone">Phone Number *</label>
-          <input type="tel" id="phone" placeholder="03XXXXXXXXX" required>
+        <div class="field error">
+          <label for="phone">Phone number</label>
+          <input id="phone" type="tel" value="0300-123" inputmode="tel" autocomplete="tel">
+          <p class="msg">Enter a valid number, e.g. 0300-1234567</p>
         </div>
-        <div>
-          <label for="serviceName">Service *</label>
-          <select id="serviceName" required>
-            <option value="">Select Service</option>
-            <option>Home Services</option>
-            <option>Health</option>
-            <option>Bills & Top-ups</option>
-            <option>Education</option>
-          </select>
+        <div class="field">
+          <label for="area">Area</label>
+          <select id="area"><option>Select your area</option><option>DHA</option><option>Clifton</option><option>Gulshan-e-Iqbal</option></select>
         </div>
-        <div>
-          <label for="providerName">Provider *</label>
-          <select id="providerName" required>
-            <option value="">Select Provider</option>
-          </select>
+        <div class="field">
+          <label for="date">Date</label>
+          <input id="date" type="date">
         </div>
-        <div>
-          <label for="customerArea">Area *</label>
-          <select id="customerArea" required>
-            <option value="">Select Area</option>
-            <option>Garden East</option>
-            <option>Gulshan</option>
-            <option>Clifton</option>
-            <option>DHA</option>
-            <option>Korangi</option>
-          </select>
+        <div class="field full">
+          <label for="slot">Time slot</label>
+          <select id="slot"><option>Morning (9am – 12pm)</option><option>Afternoon (12pm – 4pm)</option><option>Evening (4pm – 8pm)</option></select>
         </div>
-        <div>
-          <label for="bookingDate">Booking Date *</label>
-          <input type="date" id="bookingDate" required>
-        </div>
-        <div>
-          <label for="timeSlot">Time Slot *</label>
-          <select id="timeSlot" required>
-            <option value="">Select Time</option>
-            <option>09:00 AM - 11:00 AM</option>
-            <option>11:00 AM - 01:00 PM</option>
-            <option>02:00 PM - 04:00 PM</option>
-            <option>04:00 PM - 06:00 PM</option>
-          </select>
-        </div>
-        <div class="full-width">
-          <label for="notes">Additional Notes</label>
-          <textarea id="notes" rows="4" placeholder="Write additional information..."></textarea>
+        <div class="field full">
+          <label for="notes">Notes (optional)</label>
+          <textarea id="notes" placeholder="Describe the problem, floor number, landmarks…"></textarea>
+          <p class="hint">The provider will see this before confirming.</p>
         </div>
       </div>
-      <p id="formMessage" role="status"></p>
-      <button type="submit" class="submit-btn">Confirm Booking</button>
-    </form>
+      <a class="btn btn-block" href="#my-bookings">Confirm booking</a>
+    </div>
   </div>
 </section>
 
-<section class="section" id="bookings">
-  <div class="container">
-    <div class="heading">
-      <span class="tag">BOOKING HISTORY</span>
-      <h2>My Bookings</h2>
-      <p>Manage and check your service bookings.</p>
+<!-- ========== MY BOOKINGS ========== -->
+<section class="section alt" id="my-bookings">
+  <div class="wrap">
+    <div class="section-head"><h2>My Bookings</h2></div>
+    <div class="list">
+      <article class="card booking">
+        <div class="b-info"><h3>Ali Khan · Electrician</h3><span>Sat, 12 Dec · Morning (9am – 12pm)</span><span>DHA, Karachi</span></div>
+        <span class="chip pending">Pending</span>
+      </article>
+      <article class="card booking">
+        <div class="b-info"><h3>Sana Fatima · Home Cleaning</h3><span>Mon, 14 Dec · Afternoon (12pm – 4pm)</span><span>Clifton, Karachi</span></div>
+        <span class="chip confirmed">Confirmed</span>
+      </article>
+      <article class="card booking">
+        <div class="b-info"><h3>Bilal Hussain · Plumber</h3><span>Tue, 1 Dec · Evening (4pm – 8pm)</span><span>Gulshan-e-Iqbal, Karachi</span></div>
+        <span class="chip completed">Completed</span>
+      </article>
+      <article class="card booking">
+        <div class="b-info"><h3>Usman Raza · AC Technician</h3><span>Fri, 27 Nov · Morning (9am – 12pm)</span><span>North Nazimabad, Karachi</span></div>
+        <span class="chip cancelled">Cancelled</span>
+      </article>
     </div>
-
-    <div class="booking-filters">
-      <button class="status-filter active" data-status="All">All</button>
-      <button class="status-filter" data-status="Pending">Pending</button>
-      <button class="status-filter" data-status="Confirmed">Confirmed</button>
-      <button class="status-filter" data-status="Completed">Completed</button>
-      <button class="status-filter" data-status="Cancelled">Cancelled</button>
-    </div>
-
-    <div id="bookingList" class="booking-list"></div>
   </div>
 </section>
 
-<footer class="footer">
-  <div class="container footer-content">
-    <div>
-      <a href="#home" class="logo footer-logo"><span>S</span> Sahulat</a>
-      <p>Your everyday services, made easier.</p>
-    </div>
-    <div>
-      <h3>Quick Links</h3>
-      <a href="#home">Home</a>
-      <a href="#services">Services</a>
-      <a href="#providers">Providers</a>
-      <a href="#bookings">My Bookings</a>
-    </div>
-    <div>
-      <h3>Contact Us</h3>
-      <p>Karachi, Pakistan</p>
-      <p>support@sahulat.example</p>
-    </div>
-  </div>
-  <div class="copyright">
-    © 2026 Sahulat. Student demo project.
-  </div>
-</footer>
+</main>
 
-<div class="modal" id="profileModal" hidden>
-  <div class="modal-content">
-    <button class="close-btn" id="closeModal">×</button>
-    <div id="profileDetails"></div>
+<!-- ========== PROFILE MODAL ========== -->
+<div class="modal" id="profile-ali" role="dialog" aria-label="Provider profile">
+  <div class="modal-box">
+    <div class="modal-head">
+      <div class="p-top"><div class="avatar">AK</div>
+        <div><h2>Ali Khan</h2><p>Electrician · <span class="badge">✓ Verified</span></p></div></div>
+      <a class="close" href="#providers" aria-label="Close">×</a>
+    </div>
+    <p class="rating"><span class="star">★</span> 4.8 · 126 reviews</p>
+    <div class="facts">
+      <div class="fact"><b>Experience</b>9 years</div>
+      <div class="fact"><b>Price range</b>PKR 1,500 – 4,000 per visit</div>
+      <div class="fact" style="grid-column:1/-1"><b>Areas served</b>
+        <div class="tags"><span>DHA</span><span>Clifton</span><span>Saddar</span><span>PECHS</span></div></div>
+    </div>
+    <p>Wiring repairs, fan and light installation, load shedding backup (UPS/inverter) setup, and safe fault finding.</p>
+    <p style="margin-top:16px"><a class="btn btn-block" href="#book">Book Now</a></p>
   </div>
 </div>
 
-<script src="script.js"></script>
-</body>
-</html>   
+<!-- ========== FOOTER ========== -->
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="logo" href="#home">Sahulat</a>
+    <p>Everyday services for Pakistan, in one place.</p>
+    <p><a href="#categories">Services</a><a href="#providers">Providers</a><a href="#my-bookings">My Bookings</a></p>
+    <small>© 2026 Sahulat (concept design). Names and prices shown are sample data.</small>
+  </div>
+</footer>
+
 </body>
 </html>
+
+
+
+
+
+
+      
+
+       
+          
